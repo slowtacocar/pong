@@ -3,8 +3,8 @@
   "version": "0.1.0",
   "private": true,
   "dependencies": {
-    "express": "^4.17.1",
-    "socket.io": "^2.3.0"
+    "express": "^4.22.3",
+    "socket.io": "^4.8.4"
   },
   "eslintConfig": {
     "extends": [
@@ -19,7 +19,8 @@
     }
   },
   "scripts": {
-    "start": "node server/index.js"
+    "start": "node server/index.js",
+    "test": "node --test"
   },
   "devDependencies": {
     "eslint": "^7.19.0",
