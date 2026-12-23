@@ -1,7 +1,7 @@
 const GameServer = require("./GameServer");
 const express = require("express");
 const http = require("http");
-const Server = require("socket.io");
+const { Server } = require("socket.io");
 const path = require("path");
 
 const port = process.env.PORT || 3000;
