@@ -18,7 +18,7 @@ pipeline {
             securityContext:
               privileged: true
           - name: kubectl
-            image: cme-harbor.int.bobbygeorge.dev/library/jenkins-kubectl:1.27.16-3@sha256:832d08f833f787740dcad018ba899fdf972bfe8023f013564046253cf65edcbb
+            image: cme-harbor.int.bobbygeorge.dev/library/jenkins-kubectl:1.27.16-4
             command:
             - cat
             tty: true
